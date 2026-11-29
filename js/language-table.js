@@ -24,9 +24,9 @@ document.addEventListener('DOMContentLoaded', function() {
                 '<th>Reading</th>' +
                 '<td>C2</td>' +
                 '<td>C2</td>' +
+                '<td>C2</td>' +
+                '<td>C2</td>' +
                 '<td>C1</td>' +
-                '<td>C1</td>' +
-                '<td>B2</td>' +
                 '<td>B2</td>' +
                 '<td>B2</td>' +
                 '<td>B2</td>' +
@@ -37,12 +37,12 @@ document.addEventListener('DOMContentLoaded', function() {
                 '<th>Listening</th>' +
                 '<td>C2</td>' +
                 '<td>C2</td>' +
+                '<td>C2</td>' +
+                '<td>C2</td>' +
                 '<td>C1</td>' +
-                '<td>C1</td>' +
+                '<td>B1</td>' +
+                '<td>B1</td>' +
                 '<td>B2</td>' +
-                '<td>B1</td>' +
-                '<td>B1</td>' +
-                '<td>B1</td>' +
                 '<td>A2</td>' +
                 '<td>A2</td>' +
             '</tr>' +
